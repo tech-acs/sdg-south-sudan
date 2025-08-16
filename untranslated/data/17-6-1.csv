@@ -1,0 +1,75 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,2.05e-05
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,3.89e-05
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00016
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0009
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00089
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00135
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00139
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00195
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00198
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00192
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00184
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00181
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00174
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00042
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00063
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00074
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00062
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00064
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00064
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00061
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00135
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00042
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00073
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00074
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00048
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00055
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00054
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00052
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00055
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00058
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00049
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00062
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00064
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00036
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,728,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00035
+2010,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,2.0
+2011,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,4.0
+2012,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,17.0
+2013,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,100.0
+2014,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,100.0
+2015,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,150.0
+2016,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,150.0
+2017,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,200.0
+2018,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,200.0
+2019,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,200.0
+2021,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,200.0
+2022,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,200.0
+2023,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,None,NUMBER,2025-03-24T00:00:00,2023,The values for 2021 were corrected as they were not adding to the total,200.0
+2015,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,0.0
+2016,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,45.0
+2017,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,65.0
+2018,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,75.0
+2019,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,65.0
+2021,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,70.0
+2022,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,70.0
+2023,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,MTN only,70.0
+2015,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,150.0
+2016,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,45.0
+2017,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,75.0
+2018,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,75.0
+2019,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,50.0
+2021,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,60.0
+2022,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,60.0
+2023,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,60.0
+2015,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,0.0
+2016,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,60.0
+2017,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,60.0
+2018,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,50.0
+2019,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,65.0
+2021,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,70.0
+2022,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,40.0
+2023,A,0,"National Communication Authority, NCA.",IT_NET_BBNDN,728,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,MTN only,40.0

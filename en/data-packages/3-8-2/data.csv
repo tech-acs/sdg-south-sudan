@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2009,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","South Sudan High Frequency Survey 2016, Wave 3",SH_XPD_EARN10,728,PT,2024-12-03T00:00:00,2016,9.21
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","South Sudan High Frequency Survey 2016, Wave 3",SH_XPD_EARN10,728,PT,2024-12-03T00:00:00,2016,11.71
+2009,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","South Sudan High Frequency Survey 2016, Wave 3",SH_XPD_EARN25,728,PT,2024-12-03T00:00:00,2016,2.69
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator","South Sudan High Frequency Survey 2016, Wave 3",SH_XPD_EARN25,728,PT,2024-12-03T00:00:00,2016,2.71

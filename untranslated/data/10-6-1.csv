@@ -1,0 +1,89 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.25
+2016,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.25
+2017,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.25
+2018,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.25
+2019,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.25
+2020,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.23457
+2021,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.23457
+2022,A,0,African Development Bank Group Annual Report 2022,SG_INT_MBRDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,1.23457
+2015,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.53191
+2016,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.53191
+2017,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2018,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2019,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2020,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2021,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2022,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2023,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_MBRDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.5291
+2015,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.54348
+2016,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.54348
+2017,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.54348
+2018,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.54348
+2019,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.5435
+2020,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.54054
+2021,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.54054
+2022,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.53763
+2023,A,0,IFC 2023 Annual Report Volume 2,SG_INT_MBRDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.53763
+2015,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.53191
+2016,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.53191
+2017,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.5291
+2018,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.5291
+2019,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.5291
+2020,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.5291
+2021,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.52632
+2022,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.52632
+2023,A,0,IMF Annual Report 2023,SG_INT_MBRDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.52632
+2015,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2016,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2017,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2018,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2019,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2020,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2021,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2022,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2023,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_MBRDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2015,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.5
+2016,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.461
+2017,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.461
+2018,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.379
+2019,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.33762
+2020,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.19667
+2021,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.3295
+2022,A,0,African Development Bank Group Annual Report 2022,SG_INT_VRTDEV,728,IO_AFDB,PT,2024-05-07T00:00:00,2022,0.3308
+2015,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.0943
+2016,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.09
+2017,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.0902
+2018,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.089
+2019,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.0879
+2020,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.08621
+2021,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.08414
+2022,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.08269
+2023,A,0,"International Bank for Reconstruction and Development Management’s Discussion & Analysis and Financial Statements June 30, 2023",SG_INT_VRTDEV,728,IO_IBRD,PT,2024-05-07T00:00:00,2023,0.08087
+2015,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.09937
+2016,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.09937
+2017,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.09937
+2018,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.0994
+2019,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.0985
+2020,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.09918
+2021,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.09476
+2022,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.09209
+2023,A,0,IFC 2023 Annual Report Volume 2,SG_INT_VRTDEV,728,IO_IFC,PT,2024-05-07T00:00:00,2023,0.08975
+2015,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.0781
+2016,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.078
+2017,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.078
+2018,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.078
+2019,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.07801
+2020,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.07798
+2021,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.07776
+2022,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.07836
+2023,A,0,IMF Annual Report 2023,SG_INT_VRTDEV,728,IO_IMF,PT,2024-05-07T00:00:00,2023,0.0785
+2015,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.5181
+2016,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.5181
+2017,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.5181
+2018,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.5181
+2019,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.5181
+2020,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.5181
+2021,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2022,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813
+2023,A,0,UN General Assembly website http://www.un.org/en/member-states/index.html,SG_INT_VRTDEV,728,IO_UNGA,PT,2024-05-07T00:00:00,2023,0.51813

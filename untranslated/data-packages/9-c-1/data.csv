@@ -1,0 +1,33 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2013,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,41.6
+2016,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,31.0
+2017,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,30.0
+2018,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,38.0
+2019,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,48.0
+2020,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,48.0
+2021,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,48.0
+2022,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,48.0
+2023,A,0,"National Communication Authority, NCA.",IT_MOB_2GNTWK,728,PT,2025-03-06T00:00:00,2023,Percentage of population covered by mobile cellular Network,65.25
+2013,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,17.0
+2014,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,20.0
+2015,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2016,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2017,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2018,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2019,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2020,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2021,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2022,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2023,A,0,"National Communication Authority, NCA.",IT_MOB_3GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,18.0
+2015,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,10.0
+2016,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,10.0
+2017,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,10.0
+2018,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,10.0
+2019,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2020,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2021,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2022,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2023,A,0,"National Communication Authority, NCA.",IT_MOB_4GNTWK,728,PT,2025-03-06T00:00:00,2023,Zain only.,15.0
+2021,A,0,"National Communication Authority, NCA.",IT_MOB_5GNTWK,728,PT,2025-03-08T00:00:00,2023,The technology is not yet on use,0.0
+2022,A,0,"National Communication Authority, NCA.",IT_MOB_5GNTWK,728,PT,2025-03-08T00:00:00,2023,The technology is not yet on use,0.0
+2023,A,0,"National Communication Authority, NCA.",IT_MOB_5GNTWK,728,PT,2025-03-08T00:00:00,2023,The technology is not yet on use,0.0
